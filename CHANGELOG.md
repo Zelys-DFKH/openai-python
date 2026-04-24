@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.32.1 (2026-04-24)
+
+Full Changelog: [v2.32.0...v2.32.1](https://github.com/openai/openai-python/compare/v2.32.0...v2.32.1)
+
+### Bug Fixes
+
+* **api:** correct prompt_cache_retention enum value from in-memory to in_memory ([#1822](https://github.com/openai/openai-python/issues/1822)) ([f9d2d13](https://github.com/openai/openai-python/commit/f9d2d1359688a6247ecba858fc687173c480c9c8))
+
 ## 2.32.0 (2026-04-15)
 
 Full Changelog: [v2.31.0...v2.32.0](https://github.com/openai/openai-python/compare/v2.31.0...v2.32.0)
